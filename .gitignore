@@ -1,0 +1,17 @@
+# PHP files (for local XAMPP development only)
+# These won't work on Vercel but are kept for local development
+# Uncomment the lines below if you want to exclude PHP from Vercel
+# *.php
+
+# IDE and Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
